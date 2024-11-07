@@ -16,6 +16,6 @@ https://www.ravelry.com/oauth2/auth
 **Client ID**: Your client ID from Ravelry PRO  
 **Client Secret**: Your client Secret from Ravelry PRO  
 **Scope**: profile-only  
-**State**: requeststate
+**State**: requeststate  
 **Client Authentication**: Send as Basic Auth header
 
