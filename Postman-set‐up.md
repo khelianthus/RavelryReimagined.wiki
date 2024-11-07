@@ -7,9 +7,9 @@ https://www.ravelry.com/oauth2/auth
 **Header Prefix**: Bearer
 
 ## Configure New Token
-**Token Name**: access_token
-**Grant type**: Authorization Code
-**Callback URL**: https://oauth.pstmn.io/v1/callback
+**Token Name**: access_token  
+**Grant type**: Authorization Code  
+**Callback URL**: https://oauth.pstmn.io/v1/callback \\
 [x] Authorize using browser
 **Auth URL**: https://www.ravelry.com/oauth2/auth
 **Access Token URL**: https://www.ravelry.com/oauth2/token
