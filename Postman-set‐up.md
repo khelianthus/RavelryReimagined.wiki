@@ -1,5 +1,5 @@
 # POST / authenticate user
-https://www.ravelry.com/oauth2/auth
+https://www.ravelry.com/oauth2/auth   
 
 **Auth Type**: OAuth 2.0
 
