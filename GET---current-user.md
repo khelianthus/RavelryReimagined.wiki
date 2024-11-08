@@ -1,4 +1,4 @@
-https://api.ravelry.com/current_user.json
+https://api.ravelry.com/current_user.json  
 Auth Type: Bearer Token
 
 # Token
